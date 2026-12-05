@@ -307,7 +307,7 @@
    "position_low": 2,
    "position_high": 9,
    "p_title": 0.0141,
-   "p_top4": 0.5252,
+   "p_top4": 0.525,
    "p_relegation": 0.0,
    "position": 4
   },
@@ -339,7 +339,7 @@
    "position_low": 3,
    "position_high": 11,
    "p_title": 0.0029,
-   "p_top4": 0.2196,
+   "p_top4": 0.2198,
    "p_relegation": 0.0001,
    "position": 6
   },
@@ -351,11 +351,11 @@
    "goals_for": 51.7,
    "goals_against": 41.8,
    "goal_difference": 9.9,
-   "average_position": 7.81,
+   "average_position": 7.82,
    "position_low": 4,
    "position_high": 13,
    "p_title": 0.0004,
-   "p_top4": 0.1027,
+   "p_top4": 0.1026,
    "p_relegation": 0.0003,
    "position": 7
   },
@@ -371,7 +371,7 @@
    "position_low": 4,
    "position_high": 14,
    "p_title": 0.0004,
-   "p_top4": 0.0507,
+   "p_top4": 0.0508,
    "p_relegation": 0.0021,
    "position": 8
   },
@@ -404,7 +404,7 @@
    "position_high": 14,
    "p_title": 0.0001,
    "p_top4": 0.0464,
-   "p_relegation": 0.0024,
+   "p_relegation": 0.0023,
    "position": 10
   },
   {
@@ -468,7 +468,7 @@
    "position_high": 19,
    "p_title": 0.0,
    "p_top4": 0.0005,
-   "p_relegation": 0.1105,
+   "p_relegation": 0.1103,
    "position": 14
   },
   {
@@ -484,7 +484,7 @@
    "position_high": 19,
    "p_title": 0.0,
    "p_top4": 0.0003,
-   "p_relegation": 0.1618,
+   "p_relegation": 0.1617,
    "position": 15
   },
   {
@@ -500,7 +500,7 @@
    "position_high": 20,
    "p_title": 0.0,
    "p_top4": 0.0,
-   "p_relegation": 0.2949,
+   "p_relegation": 0.295,
    "position": 16
   },
   {
@@ -532,14 +532,14 @@
    "position_high": 20,
    "p_title": 0.0,
    "p_top4": 0.0,
-   "p_relegation": 0.5997,
+   "p_relegation": 0.5999,
    "position": 18
   },
   {
    "team": "Ipswich",
    "current_position": 17,
    "played": 38,
-   "points": 34.0,
+   "points": 33.9,
    "goals_for": 45.0,
    "goals_against": 75.1,
    "goal_difference": -30.2,
@@ -548,7 +548,7 @@
    "position_high": 20,
    "p_title": 0.0,
    "p_top4": 0.0,
-   "p_relegation": 0.6625,
+   "p_relegation": 0.6624,
    "position": 19
   },
   {
@@ -564,7 +564,7 @@
    "position_high": 20,
    "p_title": 0.0,
    "p_top4": 0.0,
-   "p_relegation": 0.7137,
+   "p_relegation": 0.7139,
    "position": 20
   }
  ]
