@@ -252,13 +252,13 @@
    "current_position": 1,
    "played": 38,
    "points": 80.2,
-   "goals_for": 66.1,
+   "goals_for": 66.0,
    "goals_against": 30.8,
-   "goal_difference": 35.2,
-   "average_position": 1.42,
+   "goal_difference": 35.3,
+   "average_position": 1.41,
    "position_low": 1,
    "position_high": 3,
-   "p_title": 0.6865,
+   "p_title": 0.6876,
    "p_top4": 0.9941,
    "p_relegation": 0.0,
    "position": 1
@@ -274,7 +274,7 @@
    "average_position": 2.2,
    "position_low": 1,
    "position_high": 4,
-   "p_title": 0.2537,
+   "p_title": 0.2532,
    "p_top4": 0.9574,
    "p_relegation": 0.0,
    "position": 2
@@ -290,8 +290,8 @@
    "average_position": 3.91,
    "position_low": 2,
    "position_high": 7,
-   "p_title": 0.0361,
-   "p_top4": 0.71,
+   "p_title": 0.0358,
+   "p_top4": 0.7092,
    "p_relegation": 0.0,
    "position": 3
   },
@@ -302,12 +302,12 @@
    "points": 64.3,
    "goals_for": 65.5,
    "goals_against": 38.3,
-   "goal_difference": 27.2,
+   "goal_difference": 27.1,
    "average_position": 4.76,
    "position_low": 2,
    "position_high": 9,
-   "p_title": 0.0155,
-   "p_top4": 0.5368,
+   "p_title": 0.0154,
+   "p_top4": 0.5373,
    "p_relegation": 0.0,
    "position": 4
   },
@@ -319,11 +319,11 @@
    "goals_for": 65.5,
    "goals_against": 44.1,
    "goal_difference": 21.3,
-   "average_position": 6.25,
+   "average_position": 6.24,
    "position_low": 3,
    "position_high": 11,
-   "p_title": 0.0038,
-   "p_top4": 0.2665,
+   "p_title": 0.0039,
+   "p_top4": 0.2668,
    "p_relegation": 0.0,
    "position": 5
   },
@@ -333,13 +333,13 @@
    "played": 38,
    "points": 58.2,
    "goals_for": 51.9,
-   "goals_against": 41.8,
+   "goals_against": 41.7,
    "goal_difference": 10.1,
-   "average_position": 7.2,
+   "average_position": 7.19,
    "position_low": 3,
    "position_high": 12,
-   "p_title": 0.0015,
-   "p_top4": 0.1628,
+   "p_title": 0.0014,
+   "p_top4": 0.1627,
    "p_relegation": 0.0003,
    "position": 6
   },
@@ -355,7 +355,7 @@
    "position_low": 3,
    "position_high": 12,
    "p_title": 0.001,
-   "p_top4": 0.1383,
+   "p_top4": 0.1384,
    "p_relegation": 0.0003,
    "position": 7
   },
@@ -370,7 +370,7 @@
    "average_position": 7.54,
    "position_low": 3,
    "position_high": 12,
-   "p_title": 0.0014,
+   "p_title": 0.0013,
    "p_top4": 0.1308,
    "p_relegation": 0.0003,
    "position": 8
@@ -387,7 +387,7 @@
    "position_low": 5,
    "position_high": 14,
    "p_title": 0.0002,
-   "p_top4": 0.0461,
+   "p_top4": 0.0459,
    "p_relegation": 0.0029,
    "position": 9
   },
@@ -397,7 +397,7 @@
    "played": 38,
    "points": 52.2,
    "goals_for": 53.7,
-   "goals_against": 55.3,
+   "goals_against": 55.4,
    "goal_difference": -1.6,
    "average_position": 10.04,
    "position_low": 5,
@@ -415,12 +415,12 @@
    "goals_for": 48.4,
    "goals_against": 48.8,
    "goal_difference": -0.4,
-   "average_position": 10.48,
+   "average_position": 10.47,
    "position_low": 6,
    "position_high": 15,
    "p_title": 0.0,
-   "p_top4": 0.0194,
-   "p_relegation": 0.0083,
+   "p_top4": 0.0197,
+   "p_relegation": 0.0084,
    "position": 11
   },
   {
@@ -428,14 +428,14 @@
    "current_position": 13,
    "played": 38,
    "points": 47.3,
-   "goals_for": 44.2,
+   "goals_for": 44.1,
    "goals_against": 52.4,
-   "goal_difference": -8.2,
+   "goal_difference": -8.3,
    "average_position": 12.41,
    "position_low": 7,
    "position_high": 17,
    "p_title": 0.0001,
-   "p_top4": 0.0036,
+   "p_top4": 0.0035,
    "p_relegation": 0.0386,
    "position": 12
   },
@@ -447,12 +447,12 @@
    "goals_for": 43.7,
    "goals_against": 50.2,
    "goal_difference": -6.5,
-   "average_position": 12.94,
+   "average_position": 12.93,
    "position_low": 8,
    "position_high": 18,
    "p_title": 0.0,
    "p_top4": 0.0032,
-   "p_relegation": 0.06,
+   "p_relegation": 0.0599,
    "position": 13
   },
   {
@@ -468,7 +468,7 @@
    "position_high": 19,
    "p_title": 0.0,
    "p_top4": 0.0011,
-   "p_relegation": 0.1309,
+   "p_relegation": 0.131,
    "position": 14
   },
   {
@@ -484,7 +484,7 @@
    "position_high": 19,
    "p_title": 0.0,
    "p_top4": 0.0009,
-   "p_relegation": 0.1376,
+   "p_relegation": 0.1378,
    "position": 15
   },
   {
@@ -500,7 +500,7 @@
    "position_high": 19,
    "p_title": 0.0,
    "p_top4": 0.0004,
-   "p_relegation": 0.1614,
+   "p_relegation": 0.1611,
    "position": 16
   },
   {
@@ -516,7 +516,7 @@
    "position_high": 20,
    "p_title": 0.0,
    "p_top4": 0.0,
-   "p_relegation": 0.4804,
+   "p_relegation": 0.4799,
    "position": 17
   },
   {
@@ -548,7 +548,7 @@
    "position_high": 20,
    "p_title": 0.0,
    "p_top4": 0.0,
-   "p_relegation": 0.7198,
+   "p_relegation": 0.7201,
    "position": 19
   },
   {
@@ -564,7 +564,7 @@
    "position_high": 20,
    "p_title": 0.0,
    "p_top4": 0.0,
-   "p_relegation": 0.741,
+   "p_relegation": 0.7413,
    "position": 20
   }
  ]
