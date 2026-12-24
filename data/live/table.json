@@ -258,8 +258,8 @@
    "average_position": 1.27,
    "position_low": 1,
    "position_high": 2,
-   "p_title": 0.7922,
-   "p_top4": 0.9964,
+   "p_title": 0.7924,
+   "p_top4": 0.9965,
    "p_relegation": 0.0,
    "position": 1
   },
@@ -274,8 +274,8 @@
    "average_position": 2.51,
    "position_low": 1,
    "position_high": 5,
-   "p_title": 0.1527,
-   "p_top4": 0.9271,
+   "p_title": 0.1525,
+   "p_top4": 0.9274,
    "p_relegation": 0.0,
    "position": 2
   },
@@ -286,12 +286,12 @@
    "points": 67.3,
    "goals_for": 68.8,
    "goals_against": 37.1,
-   "goal_difference": 31.6,
-   "average_position": 4.01,
+   "goal_difference": 31.7,
+   "average_position": 4.0,
    "position_low": 2,
    "position_high": 8,
-   "p_title": 0.0277,
-   "p_top4": 0.6893,
+   "p_title": 0.0278,
+   "p_top4": 0.6901,
    "p_relegation": 0.0,
    "position": 3
   },
@@ -306,8 +306,8 @@
    "average_position": 4.17,
    "position_low": 2,
    "position_high": 8,
-   "p_title": 0.0212,
-   "p_top4": 0.6538,
+   "p_title": 0.0211,
+   "p_top4": 0.653,
    "p_relegation": 0.0,
    "position": 4
   },
@@ -315,7 +315,7 @@
    "team": "Leeds",
    "current_position": 5,
    "played": 38,
-   "points": 60.5,
+   "points": 60.6,
    "goals_for": 52.7,
    "goals_against": 38.1,
    "goal_difference": 14.6,
@@ -323,7 +323,7 @@
    "position_low": 3,
    "position_high": 11,
    "p_title": 0.0025,
-   "p_top4": 0.2142,
+   "p_top4": 0.2135,
    "p_relegation": 0.0001,
    "position": 5
   },
@@ -339,7 +339,7 @@
    "position_low": 3,
    "position_high": 11,
    "p_title": 0.0013,
-   "p_top4": 0.1706,
+   "p_top4": 0.1703,
    "p_relegation": 0.0001,
    "position": 6
   },
@@ -355,7 +355,7 @@
    "position_low": 3,
    "position_high": 11,
    "p_title": 0.0014,
-   "p_top4": 0.1407,
+   "p_top4": 0.1408,
    "p_relegation": 0.0001,
    "position": 7
   },
@@ -371,8 +371,8 @@
    "position_low": 4,
    "position_high": 12,
    "p_title": 0.0004,
-   "p_top4": 0.0945,
-   "p_relegation": 0.0002,
+   "p_top4": 0.0947,
+   "p_relegation": 0.0003,
    "position": 8
   },
   {
@@ -403,7 +403,7 @@
    "position_low": 5,
    "position_high": 13,
    "p_title": 0.0004,
-   "p_top4": 0.0464,
+   "p_top4": 0.0466,
    "p_relegation": 0.0007,
    "position": 10
   },
@@ -419,7 +419,7 @@
    "position_low": 8,
    "position_high": 16,
    "p_title": 0.0,
-   "p_top4": 0.0032,
+   "p_top4": 0.0034,
    "p_relegation": 0.0175,
    "position": 11
   },
@@ -436,7 +436,7 @@
    "position_high": 17,
    "p_title": 0.0001,
    "p_top4": 0.002,
-   "p_relegation": 0.025,
+   "p_relegation": 0.0249,
    "position": 12
   },
   {
@@ -447,12 +447,12 @@
    "goals_for": 44.0,
    "goals_against": 53.9,
    "goal_difference": -9.9,
-   "average_position": 13.4,
+   "average_position": 13.39,
    "position_low": 9,
    "position_high": 18,
    "p_title": 0.0,
    "p_top4": 0.0004,
-   "p_relegation": 0.0619,
+   "p_relegation": 0.0618,
    "position": 13
   },
   {
@@ -468,7 +468,7 @@
    "position_high": 18,
    "p_title": 0.0,
    "p_top4": 0.0003,
-   "p_relegation": 0.0544,
+   "p_relegation": 0.0541,
    "position": 14
   },
   {
@@ -478,13 +478,13 @@
    "points": 41.3,
    "goals_for": 54.3,
    "goals_against": 68.7,
-   "goal_difference": -14.3,
+   "goal_difference": -14.4,
    "average_position": 14.85,
    "position_low": 11,
    "position_high": 19,
    "p_title": 0.0,
    "p_top4": 0.0001,
-   "p_relegation": 0.1653,
+   "p_relegation": 0.1652,
    "position": 15
   },
   {
@@ -500,7 +500,7 @@
    "position_high": 19,
    "p_title": 0.0,
    "p_top4": 0.0001,
-   "p_relegation": 0.2642,
+   "p_relegation": 0.264,
    "position": 16
   },
   {
@@ -525,14 +525,14 @@
    "played": 38,
    "points": 35.4,
    "goals_for": 41.8,
-   "goals_against": 76.7,
+   "goals_against": 76.6,
    "goal_difference": -34.9,
-   "average_position": 17.44,
+   "average_position": 17.43,
    "position_low": 13,
    "position_high": 20,
    "p_title": 0.0,
    "p_top4": 0.0,
-   "p_relegation": 0.5585,
+   "p_relegation": 0.5589,
    "position": 18
   },
   {
@@ -548,7 +548,7 @@
    "position_high": 20,
    "p_title": 0.0,
    "p_top4": 0.0,
-   "p_relegation": 0.5593,
+   "p_relegation": 0.5598,
    "position": 19
   },
   {
@@ -564,7 +564,7 @@
    "position_high": 20,
    "p_title": 0.0,
    "p_top4": 0.0,
-   "p_relegation": 0.8491,
+   "p_relegation": 0.8488,
    "position": 20
   }
  ]
