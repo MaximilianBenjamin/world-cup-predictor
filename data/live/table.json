@@ -253,7 +253,7 @@
    "played": 38,
    "points": 82.1,
    "goals_for": 70.1,
-   "goals_against": 32.8,
+   "goals_against": 32.7,
    "goal_difference": 37.3,
    "average_position": 1.27,
    "position_low": 1,
@@ -274,8 +274,8 @@
    "average_position": 2.51,
    "position_low": 1,
    "position_high": 5,
-   "p_title": 0.1519,
-   "p_top4": 0.9275,
+   "p_title": 0.152,
+   "p_top4": 0.9274,
    "p_relegation": 0.0,
    "position": 2
   },
@@ -303,11 +303,11 @@
    "goals_for": 63.0,
    "goals_against": 43.0,
    "goal_difference": 20.0,
-   "average_position": 4.18,
+   "average_position": 4.17,
    "position_low": 2,
    "position_high": 8,
-   "p_title": 0.0209,
-   "p_top4": 0.6528,
+   "p_title": 0.0207,
+   "p_top4": 0.6529,
    "p_relegation": 0.0,
    "position": 4
   },
@@ -323,7 +323,7 @@
    "position_low": 3,
    "position_high": 11,
    "p_title": 0.0024,
-   "p_top4": 0.2137,
+   "p_top4": 0.2139,
    "p_relegation": 0.0001,
    "position": 5
   },
@@ -339,7 +339,7 @@
    "position_low": 3,
    "position_high": 11,
    "p_title": 0.0012,
-   "p_top4": 0.1704,
+   "p_top4": 0.1702,
    "p_relegation": 0.0001,
    "position": 6
   },
@@ -355,7 +355,7 @@
    "position_low": 3,
    "position_high": 11,
    "p_title": 0.0014,
-   "p_top4": 0.1404,
+   "p_top4": 0.1403,
    "p_relegation": 0.0001,
    "position": 7
   },
@@ -371,7 +371,7 @@
    "position_low": 4,
    "position_high": 12,
    "p_title": 0.0004,
-   "p_top4": 0.0947,
+   "p_top4": 0.0948,
    "p_relegation": 0.0003,
    "position": 8
   },
@@ -403,7 +403,7 @@
    "position_low": 5,
    "position_high": 13,
    "p_title": 0.0004,
-   "p_top4": 0.0466,
+   "p_top4": 0.0467,
    "p_relegation": 0.0007,
    "position": 10
   },
@@ -435,7 +435,7 @@
    "position_low": 8,
    "position_high": 17,
    "p_title": 0.0001,
-   "p_top4": 0.0019,
+   "p_top4": 0.002,
    "p_relegation": 0.0249,
    "position": 12
   },
@@ -500,7 +500,7 @@
    "position_high": 19,
    "p_title": 0.0,
    "p_top4": 0.0001,
-   "p_relegation": 0.2639,
+   "p_relegation": 0.264,
    "position": 16
   },
   {
